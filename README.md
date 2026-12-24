@@ -1,2 +1,2 @@
-# leah-portfilio
+# leah-portfolio
 My Personal Portfolio Website
